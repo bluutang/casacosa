@@ -1,0 +1,9 @@
+:root { color-scheme: light; }
+body { margin: 0; background: #FAF7F2; color: #2A2521; font: 18px/1.65 "Jost", system-ui, sans-serif; }
+main { max-width: 640px; margin: 0 auto; padding: 72px 24px 96px; }
+h1 { font-weight: 400; font-size: 2rem; margin: 0 0 8px; }
+h2 { font-weight: 500; font-size: 1.15rem; margin: 40px 0 8px; }
+p, li { color: #3D3630; }
+.lede { color: #5E554D; margin-top: 0; }
+a { color: #2F7C73; }
+footer { margin-top: 56px; font-size: 0.9rem; color: #5E554D; }
